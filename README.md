@@ -472,7 +472,7 @@ make pacman
 make appimage
 ```
 
-Builds are transactional: a candidate is verified before it replaces the
+Builds are transactional: a candidate is verified before it replaces 
 working tree. Enabled ASAR-feature drift rejects a candidate; disabled features
 are not probed. Package scripts consume the generated `codex-app/` tree. See
 [Build and packaging](docs/build-and-packaging.md) for prerequisites, variables,
